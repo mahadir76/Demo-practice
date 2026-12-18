@@ -1,4 +1,4 @@
 # Demo-practice
 it is a practice repository
-
-this is the first demo repos iam typing 
+i am mahadir hossain 
+mist cse26
